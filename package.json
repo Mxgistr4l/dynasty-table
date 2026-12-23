@@ -1,0 +1,9 @@
+{
+  "name": "dynasty-table",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Table de jeu Dynasty, à héberger soi-même",
+  "scripts": {"start": "node serveur.mjs"},
+  "dependencies": {"ws": "8.18.0"}
+}

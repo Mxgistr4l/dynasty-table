@@ -1,0 +1,187 @@
+{
+"regles": [
+{
+"id": "r-decennie",
+"t": "Une décennie en huit étapes",
+"ref": "6",
+"h": "<p>Une partie couvre un ou plusieurs âges de dix décennies : Découvertes (1415-1515), Réformes (1515-1615), Absolutismes (1615-1715) et Révolutions (1715-1815). Chaque décennie se joue dans cet ordre :</p> <ol class=\"steps\"> <li><b>Succession.</b> Chacun lance deux dés pour son souverain (§ 7).</li> <li><b>Événements.</b> Le maître du jeu distribue et lit les cartes de la décennie (§ 9).</li> <li><b>Revenus.</b> Chacun perçoit son or et rembourse ses dettes échues (§ 10).</li> <li><b>Tours d'action.</b> Événements personnels, retrait des forces en excédent, puis deux actions (§ 11).</li> <li><b>Campagnes.</b> Les guerres se jouent en dix phases annuelles (§ 12).</li> <li><b>Entretien.</b> 1 or par soldat ou navire mobilisé encore présent (§ 14.1).</li> <li><b>Renforts.</b> Un tiers de la capacité terrestre ; les navires construits rejoignent une flotte (§ 14.2).</li> <li><b>Calendrier.</b> Contrôle du seuil de victoire, puis le marqueur avance de dix ans (§ 14.3).</li></ol>"
+},
+{
+"id": "r-valeurs",
+"t": "Les valeurs à retenir",
+"ref": "2",
+"h": "<dl class=\"defs\"> <dt>Niveau de valeur</dt><dd>De 1 à 5 : bourg rouge, village orange, ville jaune, agglomération verte, métropole bleu cyan. Il donne l'or, la puissance et les forces.</dd> <dt>Puissance</dt><dd>Somme des niveaux de toutes les cités du domaine de la dynastie.</dd> <dt>Capacités</dt><dd>La capacité terrestre égale la puissance. La capacité navale est la somme des niveaux des cités portuaires du domaine.</dd> <dt>Revenu</dt><dd>Somme des niveaux des cités non occupées du suzerain. Les dépendances ne rapportent rien.</dd> <dt>Trésorerie</dt><dd>Plafonnée à trois fois le revenu de la décennie, ou à 15 or si c'est plus ; l'excédent est perdu.</dd> <dt>Arrondis</dt><dd>À l'inférieur, sauf les pertes, les renforts et les prix fixés en part de revenu, arrondis au supérieur.</dd> <dt>Pions</dt><dd>Deux pions d'armée et deux pions de flotte par joueur, entre lesquels il répartit librement ses forces.</dd> <dt>Posséder, occuper, contrôler</dt><dd>On possède une cité qui porte son marqueur territorial. On l'occupe quand on pose son marqueur par-dessus : elle ne rapporte plus d'or mais compte toujours pour son propriétaire. On contrôle les cités non occupées de son domaine et celles qu'on occupe.</dd></dl>"
+},
+{
+"id": "r-mise",
+"t": "La mise en place",
+"ref": "5.4",
+"h": "<ol class=\"steps\"> <li>Désigner le maître du jeu, puis choisir l'âge de départ, l'âge de fin et le mode de victoire.</li> <li>Chaque joueur choisit sa dynastie parmi celles autorisées à cet âge, pose son pion de joueur à gauche d'elle sur le plateau de suivi et reçoit sa carte Atout.</li> <li>Placer les marqueurs selon le plan de l'âge, qui indique aussi qui détient le titre impérial. Un marqueur de découverte signale les cités libres déjà connues : elles sont ouvertes à tous.</li> <li>Sur le plateau de suivi, empiler les marqueurs de ses États (suzerain, dépendances) et noter puissance et revenu ; la trésorerie de départ égale le revenu, 10 or au moins. Les effectifs égalent les capacités, répartis entre les pions : armées dans des cités possédées, flottes dans un port possédé.</li> <li>Choisir deux alliés et deux rivaux, éventuellement parmi les États non-joueurs, qui acceptent alors sans jet de dé.</li> <li>Classer les cartes Événement par décennie, d'après leur dos, et poser le marqueur de calendrier sur la première décennie.</li> <li>Chacun lance deux dés : le plus haut commence, puis on tourne dans le sens horaire. Le tirage est refait à chaque séance.</li></ol>"
+},
+{
+"id": "r-atouts",
+"t": "Les atouts des dynasties",
+"ref": "5",
+"h": "<p>Chaque dynastie a un atout permanent, valable dès la mise en place et seulement si un joueur la dirige.</p> <table><thead><tr><th>Dynastie</th><th>Atout</th></tr></thead><tbody> <tr><td class=\"nw\">Capétiens</td><td><i>Cousins de toute l'Europe.</i> Vous pouvez entretenir <b>trois alliances</b> au lieu de deux.</td></tr> <tr><td class=\"nw\">Plantagenêt</td><td><i>Maîtres des mers.</i> <b>+1 en bataille navale</b>. Quand vos armées débarquent, l'ennemi n'a pas le bonus de débarquement.</td></tr> <tr><td class=\"nw\">Ottomans</td><td><i>La grande artillerie.</i> <b>+1 en siège</b>.</td></tr> <tr><td class=\"nw\">Habsbourg</td><td><i>Heureuse Autriche.</i> Vous pouvez conclure <b>un mariage à chaque décennie</b>, sans attendre un jet de succession. À égalité de voix lors d'une élection impériale, vous l'emportez.</td></tr> <tr><td class=\"nw\">Oldenbourg</td><td><i>Le péage du Sund.</i> Tant que vous possédez Copenhague, chaque dynastie de joueur qui possède un port sur la Baltique vous doit <b>2 or</b> à l'étape des revenus. Un refus vous donne un <b>casus belli</b> utilisable aussitôt.</td></tr> <tr><td class=\"nw\">Jagellon</td><td><i>La charge des hussards.</i> <b>+2 au premier jet</b> de chaque bataille livrée en plaine.</td></tr> <tr><td class=\"nw\">Riourikides</td><td><i>Le rassemblement des terres russes.</i> Vous n'avez pas besoin de casus belli contre un <b>État non-joueur voisin</b> de votre domaine. <b>+1 en bataille</b> dans vos propres cités.</td></tr> <tr><td class=\"nw\">Hohenzollern</td><td><i>La discipline prussienne.</i> <b>+1 en bataille</b>. Dès l'âge des Absolutismes : <b>+2 en bataille</b> et <b>+2 en siège</b>.</td></tr> <tr><td class=\"nw\">Wittelsbach</td><td><i>Le prince aux mille couronnes.</i> À l'étape des revenus, chacune de vos <b>dépendances</b> vous rapporte <b>2 or</b>.</td></tr> <tr><td class=\"nw\">Savoie</td><td><i>Le portier des Alpes.</i> Une fois par décennie, vous pouvez <b>rompre une alliance sans trêve ni action</b>, même en pleine guerre, et rejoindre aussitôt l'autre camp s'il vous accepte. <b>+1 en bataille</b> dans vos propres cités.</td></tr> <tr><td class=\"nw\">Doges</td><td><i>L'Arsenal.</i> Vos navires coûtent <b>1 or</b> au lieu de 2. <b>+1 en bataille navale</b>.</td></tr> <tr><td class=\"nw\">De Bourgogne</td><td><i>Les caravelles de l'infant.</i> Coloniser une cité vous coûte <b>5 or</b> au lieu de 10.</td></tr> <tr><td class=\"nw\">Angevins</td><td><i>Les prétendants.</i> Vous avez un <b>droit de succession perpétuel</b> sur la Hongrie, l'Aragon et la Pologne, et, dès l'âge des Révolutions, sur la France. Si l'un de ces États est non-joueur, le maître du jeu lance deux dés pour lui à chaque décennie : sur <b>2, 3, 11 ou 12</b>, vous pouvez le revendiquer.</td></tr> <tr><td class=\"nw\">Hanséatiques</td><td><i>Les comptoirs.</i> À l'étape des revenus, vous recevez <b>2 or</b> pour chaque dynastie de joueur qui vous ouvre l'un de ses ports par un accord écrit, et elle <b>1 or</b>. Quatre comptoirs au plus.</td></tr> <tr><td class=\"nw\">Pontifes</td><td><i>Au nom de la foi.</i> <b>+1 en bataille</b>. <b>Casus belli permanent</b> contre la dynastie qui possède Jérusalem.</td></tr> <tr><td class=\"nw\">Séfévides</td><td><i>La route de la soie.</i> À l'étape des revenus, désignez une autre dynastie de joueur : elle et vous recevez <b>3 or</b> chacune.</td></tr> <tr><td class=\"nw\">Orange-Nassau</td><td><i>La banque d'Amsterdam.</i> Quand une autre dynastie emprunte à la banque, les <b>intérêts vous reviennent</b> à l'échéance. Vous-même empruntez à la banque <b>sans intérêt</b>.</td></tr> <tr><td class=\"nw\">Vasa</td><td><i>Le lion du Nord.</i> Vos adversaires n'ont <b>jamais de bonus de nombre</b> contre vous. <b>+1 en bataille</b> hors de votre domaine.</td></tr> <tr><td class=\"nw\">De Austria</td><td><i>La flotte de l'or.</i> À l'étape des revenus, vous recevez <b>10 or</b> de plus. Avant cela, une autre dynastie peut attaquer la flotte avec au moins trois navires : chacun lance un dé ; si elle fait plus que vous, elle prend les 10 or, sinon elle perd trois navires.</td></tr></tbody></table>"
+},
+{
+"id": "r-succ",
+"t": "La succession",
+"ref": "7",
+"h": "<table><thead><tr><th>Deux dés</th><th>Résultat</th></tr></thead><tbody> <tr><td class=\"nw\">6 à 11<br><span class=\"cap\">69 % environ</span></td><td>Le souverain se maintient.</td></tr> <tr><td class=\"nw\">3 à 5<br><span class=\"cap\">25 %</span></td><td>Un héritier monte sur le trône : les revenus de la décennie sont divisés par deux. Il peut épouser l'héritier d'un joueur consentant : chacun obtient des droits de succession sur l'autre pour dix décennies, par traité écrit et signé.</td></tr> <tr><td class=\"nw\">2 ou 12<br><span class=\"cap\">6 % environ</span></td><td>Crise de succession.</td></tr></tbody></table> <p>Les Ottomans, les Doges et les Pontifes ne lancent pas les dés. En crise, chaque détenteur d'un droit peut revendiquer publiquement le trône d'un des États de la dynastie. Soit les deux parties s'accordent (l'État devient une dépendance du prétendant, trêve de deux décennies), soit c'est la guerre, sans action ni casus belli. Un droit non exercé est perdu. Un joueur en trêve ne revendique pas ; un allié qui revendique rompt l'alliance, sans trêve. Le dernier État d'un joueur ne se prend pas : sa dynastie devient vassale du prétendant (§ 13.5). Un État non-joueur ne lance les dés que si un joueur a un droit de succession sur lui.</p>"
+},
+{
+"id": "r-empire",
+"t": "Le Saint-Empire",
+"ref": "8",
+"h": "<p>Sept cités sont électives : Trèves, Heidelberg, Cologne, Prague, Berlin, Leipzig et Francfort. L'élection a lieu à la mort de l'empereur (jet de 2, 3, 4, 5 ou 12), après les crises et avant les événements. Sur 2 ou 12, l'empereur sortant ne se représente pas, sauf si toutes les voix lui reviennent ou s'abstiennent.</p> <p>Chaque voix va au joueur qui occupe la cité, sinon à celui qui la possède, sinon, pour un État non-joueur, à son allié le plus puissant ; sans allié, la cité s'abstient. Le plus grand nombre de voix l'emporte ; en cas d'égalité, la plus grande puissance, puis le dé.</p> <p>L'empereur a deux alliances de plus et entre en guerre si une cité de l'Empire est attaquée. S'il possède, occupe ou est allié à chaque cité élective pendant trois décennies, l'Empire est unifié et le titre devient héréditaire. Si un autre joueur réunit ces conditions à la fin d'une décennie, l'Empire est dissous. Les Ottomans, les Séfévides, les Doges et les Pontifes ne peuvent jamais être empereur.</p>"
+},
+{
+"id": "r-ligues",
+"t": "Les ligues et la guerre de Trente Ans",
+"ref": "8.4 et 8.5",
+"h": "<p>De la carte Les 95 thèses (1515) à la carte Les traités de Westphalie (1645), deux camps s'opposent : la ligue catholique et la ligue protestante, chacune sur sa ligne au bas du plateau de suivi. Seules des cartes Événement permettent d'y entrer. On ne se déclare pas la guerre entre membres d'une même ligue ; entre ligues opposées, pas d'alliance, et un casus belli permanent. On en sort par une carte, par un traité, ou au prix d'une action, sauf pendant la guerre de Trente Ans.</p> <p>La défenestration de Prague (1615) met les deux ligues en guerre. De la moins puissante à la plus puissante, chaque dynastie sans ligue choisit un camp ou reste neutre ; l'empereur doit choisir. Le maître du jeu lance un dé pour chaque État non-joueur dont la moitié des cités au moins sont au Saint-Empire : 1 à 3, ligue catholique ; 4 à 6, protestante ; un point de moins s'il est allié à un membre de la première, un de plus s'il l'est à un membre de la seconde. L'empereur commande son camp, la dynastie la plus puissante commande l'autre.</p> <p>La guerre dure jusqu'aux traités de Westphalie ou à une capitulation. L'emporte la ligue qui contrôle le plus de cités électives. Clause impériale : si la ligue opposée à l'empereur a gagné, son chef devient empereur, ou donne la couronne à un membre de sa ligue s'il ne peut la porter.</p>"
+},
+{
+"id": "r-mj",
+"t": "Le maître du jeu et les événements",
+"ref": "1.1 et 9",
+"h": "<p>Le maître du jeu lit les événements, distribue la parole, valide les traités et dirige les États non-joueurs quand aucun joueur n'est dans leur camp. Il peut sanctionner l'antijeu par des compensations en or. S'il joue aussi, il suit les mêmes règles, sans avantage.</p> <p>Après les successions, il distribue les cartes de la décennie d'après leur dos : logo, décennie, et la mention Commune ou le nom d'une dynastie. Les communes sont lues à tous et s'appliquent aussitôt ; les autres vont au joueur de la dynastie, qui les résout au début de son tour d'action et n'est pas tenu de les montrer avant. Si personne ne la joue, le maître du jeu applique la ligne « Sans joueur ». Quand une carte donne un rôle à une dynastie sans joueur, un autre joueur peut le tenir, le moins puissant d'abord. Un casus belli contre une dynastie sans joueur vise tous ses États, et son alliance ne compte que pour une. Une carte indique sa décennie, les dynasties concernées, une condition, ses effets et sa durée ; sans durée, elle ne vaut que pour sa décennie. Son texte l'emporte sur les règles générales, et sa note historique n'a aucun effet.</p> <p>Le marqueur de découverte est le même pour tous : il dit qu'une cité libre est connue. Celles qui le sont à la mise en place s'ouvrent à tous. Les autres sont découvertes par une carte Événement : la dynastie désignée est seule à pouvoir les coloniser pendant cinq décennies, à moins de vendre ce droit par écrit.</p>"
+},
+{
+"id": "r-cartes",
+"t": "Les mots des cartes",
+"ref": "9.3",
+"h": "<dl class=\"defs\"> <dt>Part de revenu</dt><dd>Un quart, la moitié ou un revenu entier de celui qui paie, 2 or au moins. Sans la somme, pas d'option.</dd> <dt>Voisin</dt><dd>Un joueur, ou un État, dont une cité est reliée directement à l'une des vôtres.</dd> <dt>Casus belli immédiat</dt><dd>Utilisable dès cette décennie.</dd> <dt>Choix secret</dt><dd>Chacun écrit sa réponse ; on révèle tout ensemble.</dd> <dt>Enchère</dt><dd>Mises cachées, révélées ensemble ; chacun ajoute un dé à la sienne. Le plus haut total gagne et lui seul paie sa mise. À égalité, la dynastie la moins puissante.</dd> <dt>Vote</dt><dd>Une voix par joueur. À égalité, la dynastie la moins puissante tranche.</dd> <dt>Défi</dt><dd>Un dé chacun, le plus haut gagne. Avant le jet, chacun peut acheter +1, deux fois au plus, contre un quart de son revenu à chaque fois.</dd> <dt>Révolte de force n</dt><dd>Un pion gris de n soldats occupe la cité, qui ne rapporte plus rien. Les autres dynasties peuvent lui payer des soldats, 2 or pièce, cinq au plus, sous le secret du maître du jeu. On l'attaque sans déclarer la guerre. Si elle tient à la fin de la décennie suivante et que la carte n'en dit rien, elle cesse et la dynastie perd la moitié de son revenu.</dd> <dt>Héritage</dt><dd>L'héritier reçoit l'État comme dépendance ; chaque rival choisit un quart de son revenu ou un casus belli immédiat contre lui.</dd> <dt>Proclamation</dt><dd>Un État change de nom : on remplace ses marqueurs, rien d'autre ne change.</dd> <dt>Naissance d'une dynastie</dt><dd>Une maison jouable apparaît. Un nouveau venu peut la prendre, ou le joueur le moins puissant, qui abandonne la sienne.</dd></dl>"
+},
+{
+"id": "r-revenus",
+"t": "Revenus et dettes",
+"ref": "10",
+"h": "<p>Le revenu s'ajoute à la trésorerie, plafonnée à trois fois le revenu ou à 15 or si c'est plus, puis les dettes échues sont remboursées. On se donne de l'or librement, mais on n'emprunte que pour payer un entretien ou une indemnité exigible sur-le-champ, jamais pour une action ou un événement : auprès d'un joueur, à un taux libre, ou de la banque, avec un intérêt unique de 50 %. L'échéance tombe toujours à l'étape des revenus d'une décennie à venir. Le contrat est écrit, signé et validé par le maître du jeu ; une dette échue ne se couvre jamais par un nouvel emprunt.</p> <p>En cas de banqueroute, les cités du domaine sont vendues aux enchères une à une, dans l'ordre choisi par le joueur, à partir de leur niveau de valeur et par paliers d'au moins 1 or. Sans enchérisseur, le joueur garde la cité et le reste de sa dette est annulé. Si toutes ses cités sont vendues sans couvrir la dette, le solde est annulé et le joueur est éliminé.</p>"
+},
+{
+"id": "r-action",
+"t": "Le tour d'action",
+"ref": "11",
+"h": "<p>Chaque joueur résout ses événements, retire les forces au-delà de ses capacités, puis mène deux actions l'une après l'autre. Le coût se paie au moment de choisir l'action ; une action impossible est annulée sans être perdue. Construire des navires ne compte pas comme une action.</p> <table><thead><tr><th>Action</th><th class=\"num\">Or</th><th>Effet</th></tr></thead><tbody> <tr><td>Nouer ou remplacer une alliance</td><td class=\"num\">0</td><td>Avec l'accord du partenaire. Remplacer un allié entraîne une trêve d'une décennie avec l'ancien.</td></tr> <tr><td>Remplacer un rival</td><td class=\"num\">0</td><td>Désigne un nouveau rival.</td></tr> <tr><td>Construire un casus belli</td><td class=\"num\">0</td><td>Contre un rival.</td></tr> <tr><td>Déclarer la guerre</td><td class=\"num\">0</td><td>Il faut un casus belli valide.</td></tr> <tr><td>Développer une cité</td><td class=\"num\">5</td><td>+1 niveau dès la décennie suivante, une fois par cité.</td></tr> <tr><td>Fortifier une cité</td><td class=\"num\">10</td><td>+2 en défense de siège, une fois par cité.</td></tr> <tr><td>Coloniser une cité</td><td class=\"num\">10</td><td>Une cité découverte, reliée par terre à une cité possédée ou accessible par mer depuis un port.</td></tr> <tr><td>Intégrer une dépendance</td><td class=\"num\">0</td><td>Après dix décennies consécutives.</td></tr> <tr><td>Construire des navires</td><td class=\"num\">2 par navire</td><td>Sans dépenser d'action ; prêts à l'étape des renforts.</td></tr></tbody></table>"
+},
+{
+"id": "r-diplo",
+"t": "La diplomatie",
+"ref": "11.2 à 11.5",
+"h": "<dl class=\"defs\"> <dt>Alliances</dt><dd>Deux au plus, quatre pour l'empereur. Un État non-joueur accepte sur un dé de 3 ou plus, chaque tranche de 3 or offerte ajoutant 1, perdue en cas de refus ; la Chine, les Timourides et les Moghols refusent toujours. Un allié doit rejoindre les guerres de son partenaire, sauf s'il n'a aucune cité à trois liaisons ou moins de l'adversaire (il est dispensé), s'il est en trêve avec lui (il est exclu) ou s'il est l'allié des deux camps (il reste neutre). Les alliés d'un allié ne sont pas appelés. Un refus injustifié rompt l'alliance et ouvre une trêve d'une décennie.</dd> <dt>Rivaux</dt><dd>Deux par joueur. On ne peut pas être allié à son rival.</dd> <dt>Casus belli</dt><dd>Il s'obtient par une action contre un rival, par un événement, ou quand on cède des cités (contre le bénéficiaire). Il sert une fois, dès la décennie suivante, et expire à la fin de la cinquième. Toutes les dynasties en ont un, permanent, contre celle dont la puissance atteint une fois et demie celle de la deuxième.</dd> <dt>Guerre</dt><dd>Elle coûte une action et un casus belli, sauf en conflit de succession. Jamais contre un État en trêve ni contre celui chez qui stationnent ses troupes. Les troupes adverses présentes chez le déclarant se replient aussitôt.</dd> <dt>États non-joueurs</dt><dd>Alliés ou attaqués, ils alignent autant de soldats que leur puissance propre et autant de navires que la valeur de leurs ports. Les États d'une même dynastie sans joueur se défendent ensemble. Chez un allié, ces soldats rejoignent l'armée du belligérant s'il est à cinq liaisons ou moins ; sinon, ils forment un pion gris dirigé par le joueur allié. Ils ne se régénèrent pas et ne quittent pas leur continent.</dd></dl>"
+},
+{
+"id": "r-depl",
+"t": "Les déplacements",
+"ref": "12.1 et 12.2",
+"h": "<p>Pendant les campagnes, tous les joueurs peuvent déplacer leurs forces. Une armée va d'une cité à une cité voisine par une route terrestre ; elle ne passe la mer qu'à bord de navires. Elle entre librement chez ses alliés et chez les États non-joueurs neutres ; chez une dynastie de joueur neutre, il lui faut un droit de passage. Une flotte va de port en port par les routes maritimes ; un embranchement relie sa cité aux cités de la route, et Le Caire, Nankin et Montréal rejoignent Alexandrie, Ningbo et Québec par leur fleuve (§ 2.2).</p> <p>Un pion de flotte transporte un pion d'armée. Embarquer et débarquer comptent chacun pour un mouvement, et si la flotte est détruite, l'armée qu'elle transporte est perdue. Personne n'entre dans une cité non découverte. Une flotte est à l'abri dans un port qu'elle contrôle, le sien ou celui d'un allié, sauf si le port est occupé ou si elle engage elle-même le combat.</p> <p>Chacune des dix phases d'une campagne enchaîne les mouvements (une liaison au plus), les batailles et les sièges. Une force qui a combattu ou assiégé ne bouge plus de la phase, et l'on ne traverse pas une cité adverse.</p>"
+},
+{
+"id": "r-bat",
+"t": "Les batailles",
+"ref": "12.3 et 12.4",
+"h": "<p>Les armées combattent les armées et les flottes combattent les flottes. Chaque camp lance un dé et ajoute ses bonus d'atout, de carte, de terrain et de nombre (à plusieurs dynasties, seul le meilleur atout compte) ; l'écart donne les pertes, calculées sur l'effectif du début de la bataille et arrondies au supérieur.</p> <div class=\"two\"> <table><thead><tr><th>Écart</th><th>Pertes</th></tr></thead><tbody><tr><td>Égalité</td><td>un quart de chaque camp</td></tr><tr><td>1 ou 2</td><td>un quart du perdant</td></tr><tr><td>3 ou 4</td><td>la moitié du perdant</td></tr><tr><td>5 ou plus</td><td>tout ce qui reste au perdant</td></tr></tbody></table> <table><thead><tr><th>Terrain du défenseur</th><th class=\"num\">Bonus</th></tr></thead><tbody><tr><td>Montagne (attaque d'une position)</td><td class=\"num\">+2</td></tr><tr><td>Débarquement</td><td class=\"num\">+2</td></tr><tr><td>Traversée de rivière</td><td class=\"num\">+1</td></tr><tr><td>Forêt</td><td class=\"num\">+1</td></tr><tr><td>Désert</td><td class=\"num\">+1</td></tr><tr><td>Plaine, ou île sans autre symbole</td><td class=\"num\">0</td></tr></tbody></table> </div> <p>Le nombre se compare avant chaque jet : +1 au camp qui a au moins une fois et demie l'effectif de l'autre, +2 pour le double, +3 pour le triple. On lance les dés jet après jet. Après chaque jet, chaque camp peut se replier et devient alors le vaincu ; si les deux le veulent, seul l'attaquant se replie (12.5). Un camp qui n'a plus d'unité perd la bataille et son pion quitte la carte jusqu'aux renforts.</p> <p>Le défenseur est le camp du propriétaire de la cité, sinon le camp déjà présent, sinon celui que désigne un dé. Le terrain est celui du symbole le plus proche de la cité ; son bonus se cumule avec les autres obstacles.</p>"
+},
+{
+"id": "r-siege",
+"t": "Repli, sièges et capitulation",
+"ref": "12.5 à 12.7",
+"h": "<p>Une force qui se replie gagne la cité la plus proche contrôlée par son camp, à cinq liaisons au plus, par une route libre : les forces et les cités ennemies bloquent le passage. Sans chemin, ses forces sont capturées et son pion saisi ; tout est rendu à la paix.</p> <p>Un siège est impossible si une force ennemie stationne dans la cité. Il faut autant de soldats que le niveau de la cité, le double si elle est fortifiée. Il se tente une fois par phase, après les batailles. L'attaque vaut un dé, +1 par tranche complète de 10 soldats, +1 si sa flotte bloque le port, +2 si le propriétaire reprend sa propre cité, plus les atouts et les événements. La défense vaut le niveau de la cité, +2 si elle est fortifiée, +1 en montagne. Si l'attaque égale ou dépasse la défense, la cité est prise ; sinon, l'assaut coûte 1 soldat par tranche entamée de 10.</p> <p>Un camp capitule en fin de phase s'il n'a plus aucune force mobilisée ou si toutes les cités engagées de son domaine sont occupées. Il ne peut pas refuser le traité validé.</p>"
+},
+{
+"id": "r-paix",
+"t": "Traités et paix",
+"ref": "13",
+"h": "<p>Seul l'écrit engage : traités, mariages et emprunts sont écrits, signés et validés par le maître du jeu. Un traité nomme les signataires, les clauses et une trêve d'une à trois décennies, qui protège dès la signature ; ses décennies se comptent à partir de la suivante.</p> <p>Le vainqueur peut exiger les cités qu'il occupe, et elles seules ; une indemnité jusqu'à une fois et demie le revenu du vaincu, ou 7 or si c'est davantage ; le démantèlement de fortifications ; un changement d'alliance ou de rivalité ; la réduction en dépendance ou l'indépendance d'une dépendance ; en guerre de succession, l'abandon de droits ou le transfert de l'État revendiqué ; contre l'empereur, le retrait de cités de l'Empire ; la sortie d'une ligue ou un droit de découverte. Qui cède des cités obtient un casus belli contre le bénéficiaire.</p> <p>Les troupes rentrent en un mouvement vers la cité contrôlée la plus proche de leur domaine. Une armée sans route terrestre peut exceptionnellement passer la mer sans flotte.</p> <p>Un joueur vaincu reste en jeu. Quand son suzerain devrait passer sous l'autorité d'une autre dynastie, il en devient le vassal (§ 13.5) : il garde ses États, ses tours et sa puissance, verse un quart de son revenu à chaque décennie, suit son maître à la guerre et lui demande son accord pour s'allier ou attaquer. Il a contre lui un casus belli permanent et peut, ce jour-là, s'allier aussitôt à une autre dynastie.</p>"
+},
+{
+"id": "r-fin",
+"t": "Fin de décennie et victoire",
+"ref": "3 et 14",
+"h": "<p>À l'entretien, chaque soldat ou navire mobilisé (bataille, sortie de son domaine, siège) encore présent coûte 1 or ; on emprunte la différence si besoin. Les renforts valent un tiers de la capacité terrestre, arrondi au supérieur, sans dépasser cette capacité ; ils arrivent dans des cités contrôlées du domaine. Un pion absent peut être replacé, et les forces se redistribuent entre pions à trois liaisons ou moins.</p> <p>Quatre modes de victoire au choix : la victoire classique (plus grande puissance finale), la puissance cumulée (le total ajouté au début de chaque décennie), le seuil de puissance (contrôlé en fin de décennie) ou l'ascension (puissance finale divisée par la puissance de départ, comptée pour 8 au moins). Un joueur peut abandonner avec l'accord du maître du jeu ; il est éliminé s'il n'a plus de cité après un traité ou une banqueroute. Ses États deviennent alors des États non-joueurs. Un nouveau venu peut prendre, au début d'une décennie, une dynastie sans joueur.</p>"
+}
+],
+"dyns": {
+"valois": "Au cœur du royaume de France, vous tenez l’échiquier européen : votre position centrale et vos cousinages vous ouvrent les cours de toute l’Europe de l’Ouest.",
+"plantagenet": "Retranchés derrière la mer, vous ne craignez guère l’invasion. Armez-vous d’une flotte et bâtissez, par-delà les océans, un immense empire colonial.",
+"ottomans": "Maîtres d’une position dominante, vous pouvez devenir la puissance qui fait trembler toute l’Europe chrétienne.",
+"habsbourg": "La couronne impériale semble faite pour vous. Par mariages et alliances, tenez le Saint-Empire et menez le grand jeu dynastique de l’Europe.",
+"jagellon": "Seigneurs de vastes terres, au centre de tout : l’expansion s’offre à vous dans toutes les directions.",
+"riourikides": "Rassemblez tous les Russes sous une même bannière, puis devenez le protecteur des peuples slaves.",
+"hohenzollern": "Un avenir glorieux vous attend, forgé par la discipline de vos armées. Ne sous-estimez jamais un Prussien.",
+"wittelsbach": "Prince aux mille couronnes, tissez votre toile : accumulez les dépendances à travers l’Europe.",
+"oldenbourg": "Détenteurs des couronnes scandinaves, étendez votre influence sur la Baltique. Par mariages et successions, imposez votre maison aux grandes puissances du Nord.",
+"savoie": "À la croisée des mondes français, germaniques et italiens, profitez des rivalités entre les grandes puissances pour vous faire une place dans le jeu européen.",
+"doges": "Élus de la Res publica, placez peu à peu les cités de la péninsule sous votre tutelle, par conquête et accords commerciaux.",
+"de-bourgogne": "Vos droits de succession courent jusqu’au Portugal. Au cœur des intrigues européennes, vous menez aussi les Grandes Découvertes vers le Nouveau Monde et l’Orient.",
+"angevins": "Héritiers désignés de la Hongrie, de l’Aragon et de la Pologne, vous jouez une partie atypique, au centre de tous les jeux dynastiques.",
+"hanseatiques": "Marchands avant d’être guerriers, vous avez un avantage exclusif sur les revenus. Dominez le commerce, puis les colonies, puis l’Europe.",
+"d-mxhpgvhy": "Au nom de la foi, un casus belli permanent contre le possesseur de Jérusalem et des avantages militaires conséquents vous attendent : la croisade est votre vocation.",
+"d-mxhgmrhq": "Shahs de Perse, vous tenez le carrefour des routes caravanières entre la Méditerranée et l’Inde. Contenez les Ottomans à l’ouest, surveillez les Moghols à l’est, et faites de votre empire le pivot de l’Orient.",
+"d-mxhgrq3g": "Stathouders d’une république de marchands, vous tirez votre force des comptoirs, des banques et des flottes. Des digues de Hollande aux îles aux épices, faites de la mer votre royaume.",
+"d-mxhgv6hj": "Libérateurs de la Suède, vous rêvez d’une Baltique devenue lac suédois. Vos armées aguerries peuvent faire trembler l’Empire, et vos cousins lorgnent la couronne de Pologne.",
+"d-mxhpegil": "L’empire sur lequel le soleil ne se couche jamais : Madrid, Milan, Naples, Lisbonne, le Mexique et le Pérou. Tous vos voisins ont une bonne raison de vous vouloir du mal."
+},
+"notes": {
+"ottomans": "Ni jet de succession ni mariage dynastique ; titre impérial inaccessible.",
+"oldenbourg": "Départ impossible à l’âge des Révolutions.",
+"savoie": "Départ aux âges des Découvertes ou des Réformes uniquement.",
+"doges": "Ni jet de succession ni mariage (République) ; titre impérial inaccessible. Départ impossible à l’âge des Révolutions.",
+"de-bourgogne": "Départ impossible à l’âge des Absolutismes.",
+"angevins": "Départ aux âges des Découvertes ou des Révolutions uniquement.",
+"hanseatiques": "Départ aux âges des Découvertes ou des Réformes uniquement.",
+"d-mxhpgvhy": "Ni jet de succession ni mariage (vœu de chasteté) ; titre impérial inaccessible. Départ à l’âge des Découvertes uniquement.",
+"d-mxhgmrhq": "Titre impérial inaccessible. Départ impossible à l’âge des Découvertes.",
+"d-mxhgrq3g": "Départ aux âges des Absolutismes ou des Révolutions uniquement.",
+"d-mxhgv6hj": "Départ aux âges des Réformes ou des Absolutismes uniquement.",
+"d-mxhpegil": "Départ à l’âge des Absolutismes uniquement."
+},
+"vocabulaire": [
+[
+"Part de revenu",
+"Un quart, la moitié ou un revenu entier se calculent sur le revenu de celui qui paie, au moins 2 or. Qui n’a pas la somme ne peut pas choisir l’option."
+],
+[
+"Voisin",
+"Un joueur, ou un État, dont une cité est reliée directement à l’une des vôtres. Le plus puissant, le moins puissant : selon la puissance du moment, un dé départageant les égalités."
+],
+[
+"Casus belli immédiat",
+"Utilisable dès cette décennie."
+],
+[
+"Choix secret",
+"Chacun écrit sa réponse, et l’on révèle tout ensemble."
+],
+[
+"Enchère",
+"Chacun cache sa mise, on révèle ensemble, puis chaque enchérisseur ajoute un dé. Le plus haut total l’emporte et lui seul paie sa mise. À égalité, la dynastie la moins puissante gagne."
+],
+[
+"Vote",
+"Une voix par joueur, donnée en même temps que les autres. À égalité, la dynastie la moins puissante tranche."
+],
+[
+"Défi",
+"Deux dynasties lancent un dé, le plus haut l’emporte, les ex æquo relancent. Avant le jet, chacune peut acheter +1, deux fois au plus, contre un quart de son revenu à chaque fois ; la moins puissante décide en dernier."
+],
+[
+"Révolte de force n",
+"Posez un pion gris de n soldats dans la cité, sans autre marqueur. Tant qu’il tient, la cité est occupée et ne rapporte rien. Toute autre dynastie peut lui payer des soldats à 2 or pièce, cinq au plus, à l’insu de tous sauf du maître du jeu. On attaque une révolte sans déclarer la guerre ; battue, elle rend la cité, sans siège. S’il tient encore à la fin de la décennie suivante et que la carte n’en dit rien, la révolte cesse et la dynastie perd la moitié de son revenu."
+],
+[
+"Héritage",
+"La carte désigne l’héritier et ses rivaux. L’héritier reçoit l’État comme dépendance ; chaque rival choisit alors entre un dédommagement, un quart du revenu de l’héritier, et un casus belli immédiat contre lui. Si l’État est déjà à un joueur, l’héritier reçoit seulement un casus belli immédiat contre celui-ci."
+],
+[
+"Proclamation",
+"Un État change de nom. On remplace ses marqueurs ; cités, traités, alliances et capacités restent les mêmes."
+],
+[
+"Naissance d’une dynastie",
+"Une maison jouable apparaît. Un nouveau venu peut la prendre ; à défaut, le joueur le moins puissant peut abandonner la sienne pour elle. Sinon, ses États restent sans joueur."
+]
+]
+}

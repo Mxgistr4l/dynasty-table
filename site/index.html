@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Dynasty, la table de jeu</title>
+<meta name="claude:search" content="Table de jeu en trois dimensions pour jouer à Dynasty à plusieurs, de 1415 à 1815. On se connecte avec un pseudo et un mot de passe, on choisit une partie en cours, on pose son pion à côté d'une dynastie, on déplace pions, marqueurs, cubes et cartes autour d'une table d'époque. Le maître du jeu installe un des quatre âges, mène les étapes de la décennie et tient plusieurs parties à la fois. Simulateur de plateau, jeu de stratégie historique, jeu de société en ligne.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="polices.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="vue" tabindex="0" aria-label="Table de jeu Dynasty en trois dimensions"></canvas>
+<canvas id="noms" aria-hidden="true"></canvas>
+<div id="reperes" aria-hidden="true"></div>
+
+<header id="haut" hidden>
+  <div class="marque"><b>Dynasty</b><span id="partie"></span></div>
+  <ol id="piste" aria-label="Étapes de la décennie"></ol>
+  <div class="outils"><span id="mene"></span><button id="b-etape" class="btn pri" type="button"></button></div>
+</header>
+
+<aside id="joueurs" hidden aria-label="Joueurs"></aside>
+
+<aside id="tiroir" hidden aria-label="Panneaux">
+  <nav id="onglets" role="tablist"></nav>
+  <div id="contenu"></div>
+</aside>
+
+<div id="bas" hidden>
+  <div class="rang" id="vues" role="group" aria-label="Aller à"></div>
+  <div class="rang" id="actions" role="group" aria-label="Actions"></div>
+</div>
+<div id="jette" hidden><span>Corbeille</span><small>Lâche la pièce ici pour la jeter</small></div>
+
+<div id="bulle" role="status" hidden></div>
+<div id="menu" role="menu" hidden></div>
+<div id="avis" role="status" aria-live="polite"></div>
+
+<main id="accueil">
+  <div class="plaque">
+    <h1>Dynasty</h1>
+    <p class="sous">La table de jeu, de 1415 à 1815</p>
+    <div id="charge"><div class="jauge"><i></i></div><p id="etatcharge">Ouverture de la salle</p></div>
+    <div id="entree" hidden></div>
+  </div>
+</main>
+
+<dialog id="fenetre" aria-labelledby="f-titre"><div id="f-corps"></div></dialog>
+<noscript>La table de jeu a besoin de JavaScript.</noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
