@@ -1,9 +1,11 @@
 {
   "name": "dynasty-table",
-  "version": "2.1.0",
+  "version": "2.2.1",
   "private": true,
   "type": "module",
   "description": "Table de jeu Dynasty",
+  "author": "Enzo LE BRAZIDEC",
+  "license": "SEE LICENSE IN LICENCE.txt",
   "scripts": {"start": "node serveur.mjs"},
   "dependencies": {"ws": "8.18.0"},
   "engines": {"node": ">=18"}

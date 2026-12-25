@@ -1,0 +1,90 @@
+﻿DYNASTY, JEU DE PLATEAU
+© 2026 Enzo LE BRAZIDEC. Tous droits réservés.
+
+
+1. CE QUE CELA COUVRE
+
+Le livret de règles, les cartes à jouer, les quatre cartes du monde, les
+plateaux, les pions, la boîte, les musiques, la table de jeu en ligne (textes,
+images et code), et l'ensemble qu'ils forment. La partie 4 donne les
+exceptions.
+
+
+2. CE QUE CHACUN PEUT FAIRE SANS DEMANDER
+
+- Jouer sur une table en ligne ouverte par l'auteur, ou avec son accord.
+- Ce que la loi permet à tous (Code de la propriété intellectuelle,
+  art. L. 122-5), par exemple une copie pour son seul usage privé, ou une
+  courte citation qui nomme l'auteur et la source.
+
+
+3. CE QUI DEMANDE L'ACCORD ÉCRIT DE L'AUTEUR
+
+Copier, publier, héberger, vendre, modifier ou traduire ces fichiers, en tout
+ou en partie, et en tirer un autre jeu (art. L. 122-4).
+
+Trouver ces fichiers sur Internet, par exemple dans un dépôt GitHub public, ne
+donne pas le droit de s'en servir. L'auteur s'oppose aussi à la fouille de
+textes et de données, donc à leur usage pour entraîner une intelligence
+artificielle (art. L. 122-5-3, III).
+
+
+4. CE QUI N'APPARTIENT PAS À L'AUTEUR DE DYNASTY
+
+Ces éléments gardent leur propre licence.
+
+Figures des pions d'État : icônes de https://game-icons.net, licence Creative
+Commons Attribution 3.0 (https://creativecommons.org/licenses/by/3.0/),
+recolorées et parfois modifiées.
+  Lorc : Bull, Croc jaws, Crown, Cut diamond, Eagle emblem, Horse head,
+    Jeweled chalice, Lion, Lotus, Pine tree, Queen crown, Raven, Sea
+    dragon, Skeleton key, Snake, Swan, White tower, Wolf head
+  Delapouite : Aztec calendar sun, Bear head, Cactus, Camel, Caravel,
+    Coffee beans, Cotton flower, Drakkar dragon, Elephant, Falcon moon,
+    Fleur de lys, Griffin symbol, Harp, Imperial crown, Jerusalem cross,
+    Mayan pyramid, Oyster pearl, Palm tree, Ram profile, Sailboat, Samara
+    mosque, Tiger head
+  Caro Asercion : Boar, Heraldic sun
+  Sbed : Hand, Key
+  Carl Olsen : Flame
+  Skoll : Hearts
+  Pierre Leducq : Small fishing sailboat
+
+Aigle de Russie, lions et croissant de Brunei : d'après flag-icons,
+© 2013 Panayiotis Lipiridis, licence MIT (https://flagicons.lipis.dev).
+
+Côtes des cartes, du globe et de la mappemonde : Natural Earth, domaine public.
+
+Polices Cinzel, Alegreya Sans, Petit Formal Script, Crimson Text, IM Fell
+English et Noto Serif : licence SIL Open Font License 1.1
+(https://openfontlicense.org).
+
+Musiques composées pour Dynasty, sauf le canon, d'après Pachelbel (domaine
+public) ; jouées avec la banque de sons FluidR3 GM, © 2000-2002, 2008 Frank Wen,
+licence MIT.
+
+Programmes : three.js, © 2010-2024 three.js authors ; ws, © 2011 Einar Otto
+Stangvik, 2013 Arnout Kazemier and contributors, 2016 Luigi Pinca and
+contributors ; noble, © 2019 Paul Miller. Tous trois sous licence MIT.
+
+
+TEXTE DE LA LICENCE MIT
+(flag-icons, FluidR3 GM, three.js, ws, noble)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Software, and to permit persons to whom the Software is furnished to do
+so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

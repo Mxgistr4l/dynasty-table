@@ -12,7 +12,7 @@ import {WebSocketServer} from 'ws';
 globalThis.crypto ??= webcrypto;
 const ICI = path.dirname(fileURLToPath(import.meta.url)), PAQUETS = fs.readdirSync(ICI).filter(f => /^dynasty-\d+\.pack$/.test(f)).sort(), SITE = path.join(PAQUETS.length ? deplie() : ICI, 'site'), HEBERGE = PAQUETS.length > 0 || !!process.env.RENDER;
 const [{Hote, idPartie, aPrive, vuPar}, {CLE_MJ}, {complete}] = await Promise.all(['hote', 'moteur', 'plans'].map(n => import(pathToFileURL(path.join(SITE, 'js', n + '.js')).href)));
-/** Version en ligne : le site voyage dans deux fichiers « .pack » posés à côté de ce programme. Il se déplie au démarrage dans le dossier temporaire du serveur. */
+/** Version en ligne : le site voyage dans quelques fichiers « .pack » posés à côté de ce programme. Il se déplie au démarrage dans le dossier temporaire du serveur. */
 function deplie() {
   const B = PAQUETS.map(f => fs.readFileSync(path.join(ICI, f))), h = createHash('sha1'); for (const b of B) h.update(b); const d = path.join(os.tmpdir(), 'dynasty-' + h.digest('hex').slice(0, 12)), fait = path.join(d, 'complet'); if (fs.existsSync(fait)) return d;
   for (const z of B) { const b = zlib.gunzipSync(z), n = b.readUInt32LE(0); let p = 4 + n; for (const [nom, taille, t] of JSON.parse(b.subarray(4, p).toString())) { const f = path.join(d, nom); if (!f.startsWith(d + path.sep)) throw new Error('Nom de fichier refusé : ' + nom); fs.mkdirSync(path.dirname(f), {recursive: true}); fs.writeFileSync(f, b.subarray(p, p += taille)); fs.utimesSync(f, t, t); } }
